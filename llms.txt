@@ -1,4 +1,4 @@
-# Markus Knauer — Robotics & AI Researcher
+# Markus Knauer, Robotics and AI Researcher
 
 > Personal site of Markus Knauer, Research Scientist at the German Aerospace Center (DLR),
 > Institute of Robotics and Mechatronics, and PhD candidate at the Technical University of
@@ -7,21 +7,21 @@
 
 ## Projects
 - [MOMO](https://markusknauer.github.io/projects/momo/): MOMO unifies physical, verbal and graphical robot skill adaptation on a 7-DoF torque-controlled robot. Published in IEEE RA-P 2026.
-- [CLASP](https://markusknauer.github.io/projects/clasp/): CLASP combines Vision-Language Models with Task-Parameterized KMPs for language-driven robot skill selection, composition and active acquisition from 2–5 demos.
+- [CLASP](https://markusknauer.github.io/projects/clasp/): CLASP pairs Vision-Language Models with Task-Parameterized KMPs for language-driven robot skill selection, composition and active acquisition from 2 to 5 demos.
 - [IROSA](https://markusknauer.github.io/projects/irosa/): IROSA adapts robot skills through natural language with a tool-based LLM architecture over Kernelized Movement Primitives. Published in IEEE RA-L 2026.
 - [LOCI](https://markusknauer.github.io/projects/loci/): LOCI: interactive incremental learning of generalizable robot skills with local trajectory modulation (TP-KMP). Published in IEEE RA-L 2025.
 - [Riemannian KMP](https://markusknauer.github.io/projects/riemannian-kmp/): Imitation learning on the true geometry of rotations: our Riemannian KMP carries a ring-insertion skill to a 180° setup never seen in training. IEEE T-RL 2026.
 - [RACCOON](https://markusknauer.github.io/projects/raccoon/): RACCOON grounds embodied question-answering in a robot's own world and task models using RAG, raising truthful answers from 15.9% to 82.5%. IEEE ICRA 2025.
-- [RECALL](https://markusknauer.github.io/projects/recall/): RECALL: A rehearsal-free continual learning approach for object classification achieving state-of-the-art results. Published at IEEE IROS 2022.
+- [RECALL](https://markusknauer.github.io/projects/recall/): RECALL: continual learning for object classification that stores no old images, best rehearsal-free method on four benchmarks. Published at IEEE IROS 2022.
 - [HOWS-CL-25](https://markusknauer.github.io/projects/hows-cl-25/): HOWS-CL-25: A synthetic dataset with 150,795 unique images across 25 household object categories for continual learning research, created using BlenderProc.
-- [BlenderProc](https://markusknauer.github.io/projects/blenderproc/): BlenderProc: open source procedural pipeline for photorealistic synthetic training images — RGB, depth, segmentation, normals and poses. 3.8k+ GitHub stars.
+- [BlenderProc](https://markusknauer.github.io/projects/blenderproc/): BlenderProc: open source procedural pipeline that renders photorealistic training images with depth, segmentation, normals and poses. 3.8k+ GitHub stars.
 
 ## News
-- [Two Next-Gen Spotlight Awards at ICRA 2026 in Vienna](https://markusknauer.github.io/news/icra-2026-nextgen-spotlight-awards/) (2026-06): Two Next-Gen Spotlight Awards at IEEE ICRA 2026 in Vienna for CLASP and IROSA — natural language-driven robot skill selection and adaptation.
-- [Summer Schools 2025: ELLIS Cambridge & OxML Oxford](https://markusknauer.github.io/news/summer-schools-2025/) (2025-08): ELLIS Cambridge (Probabilistic ML) and OxML Oxford (Representation Learning & Generative AI) summer schools 2025: highlights and key insights.
-- [Automatica 2025: DLR Showcasing the Future of Robotics](https://markusknauer.github.io/news/dlr-automatica-2025/) (2025-06): DLR's robotics showcase at Automatica 2025 in Munich: TORO humanoid, AIMM, EDAN assistive robot, SARA with LLM+KMP integration and the HUG haptic interface.
+- [Two Next-Gen Spotlight Awards at ICRA 2026 in Vienna](https://markusknauer.github.io/news/icra-2026-nextgen-spotlight-awards/) (2026-06): Two Next-Gen Spotlight Awards at IEEE ICRA 2026 in Vienna for CLASP and IROSA, our work on selecting and adapting robot skills with natural language.
+- [Summer Schools 2025: ELLIS Cambridge & OxML Oxford](https://markusknauer.github.io/news/summer-schools-2025/) (2025-08): ELLIS Cambridge (Probabilistic ML) and OxML Oxford (Representation Learning & Generative AI) summer schools 2025, and what I took from them.
+- [Automatica 2025: DLR Robotics at the Trade Fair](https://markusknauer.github.io/news/dlr-automatica-2025/) (2025-06): DLR robots at Automatica 2025 in Munich: the TORO humanoid, AIMM, the EDAN assistive robot, SARA with LLM + KMP motion adaptation, and the HUG haptic interface.
 - [CoRL 2024: Spotlight Presentation at CoRoboLearn Workshop](https://markusknauer.github.io/news/corl-2024-corobolearn-workshop/) (2024-11): Spotlight presentation and two papers at the CoRoboLearn Workshop (Advancing Learning for Human-Centered Collaborative Robots) at CoRL 2024 in Munich.
-- [Automatica 2023 & Hannover Fair 2024: Task-Parameterized Robot Demo](https://markusknauer.github.io/news/automatica-hannover-demo/) (2024-04): Live demonstration of task-parameterized robotic approach at Automatica 2023 and Hannover Fair 2024, showcasing interactive robot learning capabilities.
+- [Automatica 2023 & Hannover Fair 2024: Task-Parameterized Robot Demo](https://markusknauer.github.io/news/automatica-hannover-demo/) (2024-04): Live demo of a task-parameterized robot learning approach (TP-GMM) at Automatica 2023 and Hannover Fair 2024, in a workcell whose layout keeps changing.
 
 ## Pages
 - [CV & publication list](https://markusknauer.github.io/cv/)
