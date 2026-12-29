@@ -17,7 +17,7 @@
 - [BlenderProc](https://markusknauer.github.io/projects/blenderproc/): BlenderProc: open source procedural pipeline that renders photorealistic training images with depth, segmentation, normals and poses. 3.8k+ GitHub stars.
 
 ## News
-- [Joining Athenyx Robotics: From Robot Learning Research to the Factory Floor](https://markusknauer.github.io/news/joining-athenyx-robotics/) (2026-12): I joined Athenyx Robotics as Senior Machine Learning Engineer & Scientist, applying my research on robot skill learning in industry.
+- [Joining Athenyx Robotics: From Robot Learning Research to the Factory Floor](https://markusknauer.github.io/news/joining-athenyx-robotics/) (2026-11): I joined Athenyx Robotics as Senior Machine Learning Engineer & Scientist, applying my research on robot skill learning in industry.
 - [Two Next-Gen Spotlight Awards at ICRA 2026 in Vienna](https://markusknauer.github.io/news/icra-2026-nextgen-spotlight-awards/) (2026-06): Two Next-Gen Spotlight Awards at IEEE ICRA 2026 in Vienna for CLASP and IROSA, our work on selecting and adapting robot skills with natural language.
 - [Summer Schools 2025: ELLIS Cambridge & OxML Oxford](https://markusknauer.github.io/news/summer-schools-2025/) (2025-08): ELLIS Cambridge (Probabilistic ML) and OxML Oxford (Representation Learning & Generative AI) summer schools 2025, and what I took from them.
 - [Automatica 2025: DLR Robotics at the Trade Fair](https://markusknauer.github.io/news/dlr-automatica-2025/) (2025-06): DLR robots at Automatica 2025 in Munich: the TORO humanoid, AIMM, the EDAN assistive robot, SARA with LLM + KMP motion adaptation, and the HUG haptic interface.
